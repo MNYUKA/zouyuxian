@@ -226,7 +226,6 @@ mark { background: #E9E2CB; color: inherit; padding: 0 2px; border-radius: 2px; 
 /* Essay 在桌面端首行缩进 2em（书卷气）；手机端改段间距 */
 @media (min-width: 641px) {
   .article[data-format="essay"] .body > p { text-indent: 2em; }
-  .article[data-format="essay"] .body > p:first-of-type,
   .article[data-format="essay"] .body > h2 + p,
   .article[data-format="essay"] .body > h3 + p,
   .article[data-format="essay"] .body > blockquote + p { text-indent: 0; }
